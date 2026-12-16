@@ -1,28 +1,18 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Overlord banner" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/frankandocean/frankandocean/main/assets/hero-dark.svg">
+    <img src="https://raw.githubusercontent.com/frankandocean/frankandocean/main/assets/hero-light.svg" alt="Overlord — GitHub profile" width="100%">
+  </picture>
 </div>
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7DD3FC&center=true&vCenter=true&width=560&lines=Hi%2C+I%27m+Overlord;Welcome+to+my+GitHub;Always+learning%2C+always+building)](https://github.com/frankandocean)
-
-</div>
-
-## 关于我
-
-- 👋 嗨，我是 **Overlord**
-- 📍 广东
-
-## GitHub 数据
+<br>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=frankandocean&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Streak" />
+  <a href="mailto:lhw221800@gmail.com"><img src="https://raw.githubusercontent.com/frankandocean/frankandocean/main/assets/btn-email.svg" height="54" alt="Email: lhw221800@gmail.com"></a>
+  &emsp;
+  <a href="https://github.com/frankandocean"><img src="https://raw.githubusercontent.com/frankandocean/frankandocean/main/assets/btn-github.svg" height="54" alt="GitHub: frankandocean"></a>
 </p>
 
-## 联系我
-
-- 📮 Email：<a href="mailto:lhw221800@gmail.com">lhw221800@gmail.com</a>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%" />
-</div>
+<p align="center">
+  <sub>Overlord · 广东</sub>
+</p>
