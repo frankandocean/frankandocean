@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/frankandocean/frankandocean/main/assets/profile-maximal.png" alt="Overlord — Astral Archive" width="100%">
+  <picture>
+    <source type="image/svg+xml" srcset="https://raw.githubusercontent.com/frankandocean/frankandocean/main/assets/profile-maximal-animated.svg">
+    <img src="https://raw.githubusercontent.com/frankandocean/frankandocean/main/assets/profile-maximal.png" alt="Overlord — Astral Archive animated" width="100%">
+  </picture>
 </div>
 
 <p align="center">
