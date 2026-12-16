@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 238 56" width="238" height="56" role="img" aria-label="lhw221800@gmail.com">
+<defs>
+  <linearGradient id="pill" x1="0" y1="0" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#1E1530"/>
+    <stop offset="1" stop-color="#181126"/>
+  </linearGradient>
+</defs>
+<rect x="0.75" y="0.75" width="236.5" height="54.5" rx="27.25" fill="url(#pill)" stroke="#4A3868" stroke-width="1.5"/>
+<g transform="translate(24, 18)" fill="none" stroke="#E9C46A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="18" height="13" rx="3"/><path d="M2.5 5.5 L10 11 L17.5 5.5"/></g>
+<text x="56" y="33.5" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="14.5" fill="#F1EAFF" letter-spacing="0.4">lhw221800@gmail.com</text>
+</svg>
